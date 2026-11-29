@@ -239,6 +239,3 @@ I started printing the other half with a different color. I was using a library 
 
 ![WhatsApp Image 2026-11-28 at 8.58.15 PM](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/879a30f21e19d75590022e198c03dd9cc53fcd161c0c566535399b8119acb422.jpg)
 Its beautiful :D
-## Waiting
-
-Im still waiting on the screws. Hope I get them soon.
